@@ -17,3 +17,9 @@ _Folder link for the logs: https://goo.gl/xXJ4sH_
 - Designing of Sequence Diagrams
 - Designing of User Interface mockups
 - Overview on the Domain Lexicon
+
+### Fourth Meeting log (15.11.2015)
+- Discussed on the Analysis Report Feedback
+- Made high level decisions about the Design  
+- Discussed on what and how we could improve the Analysis
+- Talked about some miscellaneous aspects of the project in general
