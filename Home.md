@@ -23,3 +23,8 @@ _Folder link for the logs: https://goo.gl/xXJ4sH_
 - Made high level decisions about the Design  
 - Discussed on what and how we could improve the Analysis
 - Talked about some miscellaneous aspects of the project in general
+
+### Fifth Meeting log (23.11.2015)
+- Decisions on the implementation
+- High level outlining of the strategy
+- Distribution of work among teammates
