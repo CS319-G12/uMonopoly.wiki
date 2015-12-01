@@ -28,3 +28,9 @@ _Folder link for the logs: https://goo.gl/xXJ4sH_
 - Decisions on the implementation
 - High level outlining of the strategy
 - Distribution of work among teammates
+
+### Sixth Meeting log (01.12.2015)
+- Further decisions on the implementation
+- Decisions on the Object Design
+- Code reconstruction decision to fit with the design pattern structures
+- Distribution of work among teammates
